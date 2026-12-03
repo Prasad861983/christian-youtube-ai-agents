@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "Christian YouTube AI Agents",
+    "slug": "christian-youtube-ai-agents",
+    "scheme": "christianai",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "android": {
+      "package": "com.christianai.agents"
+    },
+    "plugins": ["expo-router"]
+  }
+}
