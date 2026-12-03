@@ -1,0 +1,15 @@
+{
+  "name": "christian-youtube-ai-agents",
+  "private": true,
+  "version": "0.1.0",
+  "packageManager": "pnpm@9.15.0",
+  "scripts": {
+    "dev:web": "pnpm --filter @christian-ai/web dev",
+    "dev:mobile": "pnpm --filter @christian-ai/mobile start",
+    "build:web": "pnpm --filter @christian-ai/web build",
+    "typecheck": "pnpm -r typecheck"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3"
+  }
+}
