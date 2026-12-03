@@ -7,6 +7,10 @@ export type EvidenceKind =
   | "historical_source"
   | "theological_source"
   | "interpretation"
+  | "exegetical_observation"
+  | "theological_synthesis"
+  | "tradition_specific_position"
+  | "open_question"
   | "inference";
 
 export interface ResearchRequest {
@@ -60,3 +64,5 @@ export const THEOLOGY_RESEARCH_SECTIONS = [
   "Contemporary application",
   "Bibliography and further study"
 ] as const;
+
+export * from "./verification";
