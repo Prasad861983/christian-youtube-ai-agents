@@ -35,6 +35,14 @@ pnpm dev:mobile
 ## Current milestone
 Milestone 1 establishes the app foundations and a theology research workspace UI. AI provider integration, database persistence, source ingestion, authentication, and production deployment are intentionally not enabled until their configuration and review requirements are agreed.
 
+## Theology research policy and verification
+- `docs/THEOLOGY-RESEARCH-RULES.md` defines the balanced, Scripture-first research standards.
+- `prompts/theology-research-system-prompt.md` contains the reusable agent system prompt.
+- `docs/SOURCE-VERIFICATION-ARCHITECTURE.md` defines source discovery, retrieval, claim matching, verification, and human-review gates.
+- `packages/theology-core/src/verification.ts` provides typed source records and deterministic metadata checks.
+
+The verification helpers check metadata and declared verification states only. They do not fetch sources or prove that a source supports a claim. Live AI, source retrieval, persistence, and human-review workflows remain future integrations.
+
 ## Safety and theological integrity
 The system must not invent Bible quotations or citations. It should identify Bible translation/version, book, chapter, and verse when available; label uncertainty; distinguish descriptive exegesis from doctrinal synthesis; and require human review for teaching outputs.
 
